@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoMo SMS XML Processing App</title>
+    <link rel="stylesheet" href="web/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MoMo SMS XML Processing Dashboard</h1>
+            <p>Process and analyze SMS XML data with real-time insights</p>
+        </header>
+        
+        <main>
+            <section class="upload-section">
+                <h2>Upload XML Files</h2>
+                <div class="upload-area">
+                    <input type="file" id="xmlFileInput" accept=".xml" multiple>
+                    <button id="uploadBtn">Upload Files</button>
+                </div>
+            </section>
+            
+            <section class="stats-section">
+                <h2>Processing Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total Records</h3>
+                        <span id="totalRecords">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Processed</h3>
+                        <span id="processedRecords">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Errors</h3>
+                        <span id="errorRecords">0</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="charts-section">
+                <h2>Data Visualization</h2>
+                <div class="chart-container">
+                    <canvas id="dataChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="web/chart_handler.js"></script>
+</body>
+</html>

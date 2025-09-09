@@ -1,0 +1,2 @@
+# This file ensures the dead_letter directory is tracked by git
+# Failed processing records will be stored here
